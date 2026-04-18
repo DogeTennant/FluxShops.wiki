@@ -1,0 +1,12 @@
+This is the FluxShops Wiki, check below to see any relevant section you need help with.
+
+- [Configuration Reference](../../wiki/Configuration)
+- [Permissions](../../wiki/Permissions)
+- [Tax System](../../wiki/Tax-System)
+- [Co-Owners & Revenue Sharing](../../wiki/Co-Owners)
+- [Price Limits](../../wiki/Price-Limits)
+- [Shop Browser & Expiry](../../wiki/Shop-Browser)
+- [Holograms](../../wiki/Holograms)
+- [PlaceholderAPI](../../wiki/Placeholders)
+- [Storage & Migration](../../wiki/Storage)
+- [Translations](../../wiki/Translations)
