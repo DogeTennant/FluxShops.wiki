@@ -1,7 +1,7 @@
 This is the FluxShops Wiki. Check below to see any relevant section you need help with.
 
 - [Configuration Reference](https://github.com/DogeTennant/FluxShops/wiki/Configuration)
-- [Permissions](../../wiki/Permissions)
+- [Permissions](https://github.com/DogeTennant/FluxShops/wiki/Permissions)
 - [Tax System](../../wiki/Tax-System)
 - [Co-Owners & Revenue Sharing](../../wiki/Co-Owners)
 - [Price Limits](../../wiki/Price-Limits)
