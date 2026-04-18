@@ -1,4 +1,4 @@
-This is the FluxShops Wiki, check below to see any relevant section you need help with.
+This is the FluxShops Wiki. Check below to see any relevant section you need help with.
 
 - [Configuration Reference](../../wiki/Configuration)
 - [Permissions](../../wiki/Permissions)
